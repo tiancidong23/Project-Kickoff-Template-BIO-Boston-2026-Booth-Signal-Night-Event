@@ -18,7 +18,7 @@ Demonstrate project kickoff planning, including scope, stakeholders, timeline, r
 
 ## Video Presentation
 
-YouTube Link: *(add your link here)*
+YouTube Link: https://youtu.be/bQGnF9R9OI8
 
 ## Author
 
