@@ -8,7 +8,7 @@ BIO Boston 2026 Booth Activation + **Signal Night** (300-attendee networking eve
 
 ## Included Files
 
-* Project Kickoff Document
+* Project Kickoff Document (also see here:https://tiancidong23.atlassian.net/wiki/pages/resumedraft.action?draftId=557072)
 * RACI Chart
 * README.md
 
